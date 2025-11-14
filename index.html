@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Journal</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="left-section">
+        <i class="fa-solid fa-book"></i>
+        <div class="logo">My Journal</div>
+      </div>
+
+      <div class="top-buttons">
+        <a href="../Pages/settings.html" class="icon-btn" title="Settings"
+          ><i class="fa-solid fa-gear"></i
+        ></a>
+        <a href="../Pages/profile.html" class="icon-btn" title="Profile"
+          ><i class="fa-solid fa-user"></i
+        ></a>
+        <a href="#" class="icon-btn" title="Notifications"
+          ><i class="fa-solid fa-bell"></i
+        ></a>
+        <a href="../Pages/login.html" class="icon-btn logout" title="Logout"
+          ><i class="fa-solid fa-right-from-bracket"></i
+        ></a>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Sidebar -->
+      <aside>
+        <h3>My Journal</h3>
+
+        <a href="../Pages/secret.html" class="new-btn">+ New</a>
+
+        <a href="../Pages/to_do.html" class="todo-btn">🗒️ To-Do</a>
+
+        <input type="text" placeholder="Search entries..." />
+
+        <div class="entry blue">
+          <h4>Morning meditation success</h4>
+          <p>Started the day with a peaceful 20-minute session...</p>
+        </div>
+
+        <div class="entry green">
+          <h4>Weekend hiking adventure</h4>
+          <p>Explored the mountain trail with friends...</p>
+        </div>
+
+        <div class="entry purple">
+          <h4>Work presentation prep</h4>
+          <p>Spent the evening preparing for tomorrow...</p>
+        </div>
+      </aside>
+
+      <!-- Main Section -->
+      <main>
+        <h2>Welcome to your Journal</h2>
+        <p>Select an entry to edit or create a new one</p>
+        <a href="../Pages/secret.html" class="start-btn">Start Writing</a>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Journal - Register</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="../css/register.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="login-box">
+        <div class="logo">
+          <span class="icon"></span>
+          <i class="fa-solid fa-arrow-left"></i>
+          <h2>My Journal</h2>
+          <p>Create your account</p>
+        </div>
+
+        <div class="tabs">
+          <a href="../Pages/login.html">Login</a>
+          <p class="active">Register</p>
+        </div>
+
+        <form>
+          <label for="name">Full Name</label>
+          <div class="input-field">
+            <span class="input-icon"></span>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <label for="email">Email</label>
+          <div class="input-field">
+            <span class="input-icon"></span>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <label for="password">Password</label>
+          <div class="input-field">
+            <span class="input-icon"></span>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <label for="confirm">Confirm Password</label>
+          <div class="input-field">
+            <span class="input-icon"></span>
+            <input
+              type="password"
+              id="confirm"
+              placeholder="Confirm your password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="login-btn">Register</button>
+
+          <div class="extra-links">
+            <a href="login.html" class="register"
+              >Already have an account? Login</a
+            >
+          </div>
+
+          <p class="secure">Secure & Private</p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

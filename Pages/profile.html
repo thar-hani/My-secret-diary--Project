@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Journal - Profile</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/profile.css" />
+  </head>
+  <body>
+    <div class="profile-box">
+      <div class="profile-header">
+        <h2>My Secret Diary</h2>
+        <p>Your personal profile</p>
+      </div>
+
+      <div class="profile-pic">
+        <img src="" alt="Profile Picture" />
+        <label for="upload-photo" class="select-btn">Select Photo</label>
+        <input type="file" id="upload-photo" accept="image/*" />
+      </div>
+
+      <form class="profile-form">
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+      </form>
+      <br />
+      <a class="edit-btn" href="./edit_profile.html">Edit Profile</a>
+      <div class="back-section">
+        <a href="../index.html" class="back-btn">← Back to Login</a>
+      </div>
+    </div>
+  </body>
+</html>

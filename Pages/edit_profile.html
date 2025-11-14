@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Profile</title>
+    <link rel="stylesheet" href="../css/edit_profile.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="edit-box">
+        <div class="header">
+          <a href="../Pages/profile.html" class="back-btn">← Back</a>
+          <h2>Edit Profile</h2>
+        </div>
+
+        <form>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+
+          <label for="age">Age</label>
+          <input type="number" id="age" placeholder="Enter your age" required />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label for="password">New Password</label>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter new password"
+            required
+          />
+
+          <label for="confirm">Confirm Password</label>
+          <input
+            type="password"
+            id="confirm"
+            placeholder="Re-enter new password"
+            required
+          />
+
+          <button type="submit" class="save-btn">Save Changes</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f9f9ff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  color: #111827;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 30px;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.4em;
+  color: #333;
+}
+
+.top-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Icon buttons */
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #444;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: all 0.3s ease;
+}
+
+.icon-btn:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.back-btn {
+  background: #6c63ff;
+  color: white;
+}
+
+.icon-btn.logout {
+  background: #ffecec;
+  color: #b10000;
+}
+
+.icon-btn.logout:hover {
+  background: #ffdddd;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex: 1;
+  height: calc(100vh - 70px);
+}
+
+/* Sidebar */
+aside {
+  width: 280px;
+  background: #fff;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+aside h3 {
+  margin-bottom: 10px;
+}
+
+.new-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: #6c63ff;
+  color: white;
+  padding: 8px 0;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.new-btn:hover {
+  background: #5a55d6;
+}
+
+aside input {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.entry {
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.entry:hover {
+  background: #dde2ff;
+}
+
+.entry.green { background: #e8fff0; }
+.entry.purple { background: #f5eaff; }
+
+.entry h4 {
+  margin-bottom: 4px;
+}
+
+.entry p {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Timeline section */
+.timeline {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.timeline h1 {
+  font-size: 1.6em;
+  margin-bottom: 15px;
+}
+
+.view-switch {
+  margin-bottom: 30px;
+}
+
+.view-switch button {
+  border: none;
+  background: #f1f5f9;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.view-switch .active {
+  color:black;
+  text-decoration: none;
+}
+
+.entry-item {
+  display: flex;
+  align-items: flex-start;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #3b82f6;
+  border-radius: 50%;
+  margin-right: 12px;
+  margin-top: 6px;
+}
+
+.content h2 {
+  font-size: 1.1em;
+  margin: 0;
+}
+
+.date {
+  font-size: 0.85em;
+  color: #6b7280;
+}
+
+p {
+  margin: 6px 0;
+}
+
+.tags span {
+  display: inline-block;
+  background: #f3f4f6;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 0.8em;
+  margin-right: 6px;
+}
+
+.status {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  font-size: 0.8em;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.peaceful { background: #dbeafe; color: #1e3a8a; }
+.accomplished { background: #dcfce7; color: #166534; }
+.excited { background: #ffedd5; color: #9a3412; }
+.inspired { background: #f3e8ff; color: #6b21a8; }
+
+
+/* Timeline Header Section */
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.timeline-header h1 {
+  font-size: 1.6em;
+  color: #333;
+}
+
+.timeline-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Add To-Do Button */
+.add-todo-btn {
+  background: #6c63ff;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+.add-todo-btn:hover {
+  background: #5a55d6;
+}
+/* Timeline Buttons Layout Fix */
+.timeline-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;             /* equal spacing between buttons */
+  margin-top: 4px;
+}
+
+/* Make all buttons uniform */
+.timeline-buttons a,
+.timeline-buttons button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.95em;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Add To-Do button */
+.timeline-buttons .add-todo-btn {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.timeline-buttons .add-todo-btn:hover {
+  background: #5a55d6;
+}
+
+/* Calendar button */
+.timeline-buttons button {
+  background: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.timeline-buttons button:hover {
+  background: #f4f4f4;
+}
+
+/* Save link */
+.timeline-buttons a.active {
+  color: #6c63ff;
+  font-weight: 600;
+  text-decoration: none;
+}

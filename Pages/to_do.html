@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Journal Timeline</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="../css/to_do.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="left-section">
+        <a href="../index.html" class="icon-btn back-btn" title="Back">
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <div class="logo">My Journal</div>
+      </div>
+
+      <div class="top-buttons">
+        <a href="../Pages/settings.html" class="icon-btn" title="Settings"
+          ><i class="fa-solid fa-gear"></i
+        ></a>
+        <a href="../Pages/profile.html" class="icon-btn" title="Profile"
+          ><i class="fa-solid fa-user"></i
+        ></a>
+        <a href="#" class="icon-btn" title="Notifications"
+          ><i class="fa-solid fa-bell"></i
+        ></a>
+        <a href="../Pages/login.html" class="icon-btn logout" title="Logout"
+          ><i class="fa-solid fa-right-from-bracket"></i
+        ></a>
+      </div>
+    </header>
+
+    <!-- Container -->
+    <div class="container">
+      <!-- Sidebar -->
+      <aside>
+        <h3>My Journal</h3>
+        <a href="../Pages/secret.html" class="new-btn">+ New</a>
+        <input type="text" placeholder="Search entries..." />
+
+        <div class="entry blue">
+          <h4>Morning meditation success</h4>
+          <p>Started the day with a peaceful 20-minute session...</p>
+        </div>
+
+        <div class="entry green">
+          <h4>Weekend hiking adventure</h4>
+          <p>Explored the mountain trail with friends...</p>
+        </div>
+
+        <div class="entry purple">
+          <h4>Work presentation prep</h4>
+          <p>Spent the evening preparing for tomorrow...</p>
+        </div>
+      </aside>
+
+      <!-- Timeline Section -->
+      <main class="timeline">
+        <div class="timeline-header">
+          <h1>To-Do Timeline</h1>
+          <div class="timeline-buttons">
+            <a href="../Pages/add-to-do.html" class="add-todo-btn"
+              ><i class="fa-solid fa-plus"></i> Add To-Do</a
+            >
+
+            <a class="active" href="../index.html">Save</a>
+          </div>
+        </div>
+
+        <div class="entry-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h2>Morning reflections</h2>
+            <p class="date">2025-09-22</p>
+            <p>Started the day with meditation...</p>
+            <div class="tags"></div>
+          </div>
+        </div>
+
+        <div class="entry-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h2>Work achievements</h2>
+            <p class="date">2025-09-22</p>
+            <p>Completed the project milestone...</p>
+            <div class="tags"></div>
+          </div>
+        </div>
+
+        <div class="entry-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h2>Weekend plans</h2>
+            <p class="date">2025-09-21</p>
+            <p>Excited about the upcoming trip...</p>
+            <div class="tags"></div>
+          </div>
+        </div>
+
+        <div class="entry-item">
+          <div class="dot"></div>
+          <div class="content">
+            <h2>Book club discussion</h2>
+            <p class="date">2025-09-20</p>
+            <p>Interesting insights from today's book...</p>
+            <div class="tags"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

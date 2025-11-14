@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Journal - To-Do</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="../css/add-to-do.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="left-section">
+        <i class="fa-solid fa-book"></i>
+        <div class="logo">My Journal</div>
+      </div>
+
+      <div class="top-buttons">
+        <a href="../Pages/settings.html" class="icon-btn" title="Settings"
+          ><i class="fa-solid fa-gear"></i
+        ></a>
+        <a href="../Pages/profile.html" class="icon-btn" title="Profile"
+          ><i class="fa-solid fa-user"></i
+        ></a>
+        <a href="#" class="icon-btn" title="Notifications"
+          ><i class="fa-solid fa-bell"></i
+        ></a>
+        <a href="../Pages/login.html" class="icon-btn logout" title="Logout"
+          ><i class="fa-solid fa-right-from-bracket"></i
+        ></a>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+      <div class="todo-container">
+        <h2>My To-Do List</h2>
+        <p class="subtext">Plan your day and stay organized ✨</p>
+
+        <form class="todo-form">
+          <input type="text" placeholder="Enter a task..." required />
+          <input type="date" required />
+          <input type="time" required />
+          <button type="submit">
+            <a href="../Pages/to_do.html" class="add">Add</a>
+          </button>
+        </form>
+
+        <ul class="todo-list">
+          <li>
+            <div class="task-top">
+              <input type="checkbox" />
+              <span>Finish my journal entry</span>
+            </div>
+            <small> 13 Nov 2025 | 09:00 PM</small>
+          </li>
+
+          <li>
+            <div class="task-top">
+              <input type="checkbox" />
+              <span>Read for 20 minutes</span>
+            </div>
+            <small> 14 Nov 2025 | 08:00 AM</small>
+          </li>
+
+          <li>
+            <div class="task-top">
+              <input type="checkbox" />
+              <span>Go for a short walk</span>
+            </div>
+            <small> 14 Nov 2025 | 06:30 PM</small>
+          </li>
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>

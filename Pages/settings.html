@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Journal - Settings</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/settings.css" />
+  </head>
+  <body>
+    <header>
+      <div class="left-section">
+        <a href="../index.html" class="icon-btn back-btn" title="Back">
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <div class="logo">My Journal</div>
+      </div>
+
+      <div class="top-buttons">
+        <a href="../Pages/settings.html" class="icon-btn" title="Settings"
+          ><i class="fa-solid fa-gear"></i
+        ></a>
+        <a href="../Pages/profile.html" class="icon-btn" title="Profile"
+          ><i class="fa-solid fa-user"></i
+        ></a>
+        <a href="#" class="icon-btn" title="Notifications"
+          ><i class="fa-solid fa-bell"></i
+        ></a>
+        <a href="../Pages/login.html" class="icon-btn logout" title="Logout"
+          ><i class="fa-solid fa-right-from-bracket"></i
+        ></a>
+      </div>
+    </header>
+    <main>
+      <h2>Settings <a class="done" href="../index.html">Done</a></h2>
+      <div class="settings">
+        <div class="card">
+          <h3>General</h3>
+          <div class="row">
+            <div>
+              <div class="label">Theme</div>
+              <div class="desc">Choose your preferred appearance</div>
+            </div>
+            <div class="select">
+              <select>
+                <option>Light</option>
+                <option>Black</option>
+                <option>white</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <div class="label">Auto-save</div>
+              <div class="desc">Automatically save entries as you type</div>
+            </div>
+            <div class="toggle"></div>
+          </div>
+          <div class="row">
+            <div>
+              <div class="label">Notifications</div>
+              <div class="desc">Remind me to write daily</div>
+            </div>
+            <div class="toggle off"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Privacy & Security</h3>
+          <div class="row">
+            <div>
+              <div class="label">Privacy Mode</div>
+              <div class="desc">Control who can see your entries</div>
+            </div>
+            <div class="select">
+              <select>
+                <option>Private</option>
+                <option>Public</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
