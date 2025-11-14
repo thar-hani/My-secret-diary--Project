@@ -13,7 +13,7 @@ header {
   background: white;
   padding: 10px 30px;
   border-bottom: 1px solid #ddd;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 6px rgba(216, 63, 63, 0.05);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -92,13 +92,13 @@ h2 {
 .done {
   text-decoration: none;
   background: #fff;
-  color: #111827;
+  color: #7a5fdb;
   border: 1px solid #e5e7eb;
   border-radius: 6px;
   padding: 6px 14px;
 }
 .settings {
-  display: grid;
+
   grid-template-columns: 1fr 1fr;
   gap: 30px;
   margin-top: 30px;
@@ -123,7 +123,7 @@ h2 {
 }
 .desc {
   font-size: 13px;
-  color: #6b7280;
+  color: #8c75aa;
 }
 .select {
   border: 1px solid #e5e7eb;
@@ -135,7 +135,7 @@ h2 {
   width: 40px;
   height: 20px;
   border-radius: 999px;
-  background: #111827;
+  background: #5072bc;
   position: relative;
 }
 .toggle::after {
@@ -157,7 +157,7 @@ h2 {
 }
 .small {
   font-size: 12px;
-  color: #6b7280;
+  color: #5574b1;
   margin-top: 5px;
 }
 .button {
@@ -169,7 +169,7 @@ h2 {
   font-size: 14px;
 }
 .button.connect {
-  color: #1f2937;
+  color: #6992cb;
 }
 .button.disconnect {
   background: #111827;
@@ -194,7 +194,7 @@ h2 {
 }
 .integration-info span:last-child {
   font-size: 13px;
-  color: #6b7280;
+  color: #2a66dc;
 }
 
 .select select {

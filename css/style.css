@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #b0b7cc;
+  background: #c0c0d7;
   display: flex;
   flex-direction: column;
   height: 100vh;
@@ -103,7 +103,7 @@ aside h3 {
   display: block;
   width: 100%;
   text-align: center;
-  background: #6c63ff;
+  background: #827deb;
   color: white;
   padding: 8px 0;
   border-radius: 6px;
@@ -176,7 +176,7 @@ main h2 {
 }
 
 .start-btn {
-  background: #fdef7f;
+  background: #f9f2bc;
   color: rgb(7, 4, 4);
   text-decoration: none;
   padding: 10px 20px;
@@ -186,7 +186,7 @@ main h2 {
 }
 
 .start-btn:hover {
-  background: #ebcf2e;
+  background: #fae882;
 }
 
 /* To-Do Button */
@@ -194,7 +194,7 @@ main h2 {
   display: block;
   width: 100%;
   text-align: center;
-  background: #e39622;
+  background: #f3f1b7;
   color: #333;
   padding: 8px 0;
   border-radius: 6px;
@@ -203,5 +203,5 @@ main h2 {
   font-weight: 500;
 }
 .todo-btn:hover {
-  background: #f0b050;
+  background: #ede5a3;
 }
